@@ -44,7 +44,6 @@ AI Automation & n8n Developer, specializing in **Agentic AI systems**, autonomou
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
-- 🔭 **Currently working on:** CampusConnect (University Management Platform)
 - 👯 **Looking to collaborate:** n8n automation workflows, AI agent pipelines, and web applications
 - 🤝 **Looking for help with:** Connecting complex backend systems and building smoother web interfaces
 - 🌱 **Currently learning:** Agentic AI architectures, advanced n8n workflows, and modern web scaling
@@ -52,16 +51,6 @@ AI Automation & n8n Developer, specializing in **Agentic AI systems**, autonomou
 - ⚡ **Fun fact:** I love building interactive web games and automating tasks in a single sitting!
 
 ---
-
-## 🚧 Currently Building
-
-### 🎓 CampusConnect (University Management Platform)
-- **Problem:** University communication and student management features are fragmented across disparate systems.
-- **Solution:** Developing a centralized platform featuring a Smart Digital Notice Board, Complaint System, and Lost & Found portal.
-- **Result:** Unified campus management web application engineered for student workflow efficiency.
-
-[![In Progress](https://img.shields.io/badge/🚧_Status-Active_Development-FFD166?style=for-the-badge)](#)
-
 ---
 
 ## 🚀 Featured Projects — AI & Automation
@@ -158,6 +147,15 @@ AI Automation & n8n Developer, specializing in **Agentic AI systems**, autonomou
 - **Result:** Comprehensive awareness tool designed for vulnerability mitigation.
 
 [![GitHub](https://img.shields.io/badge/📁_Source_Code-00F5D4?style=for-the-badge&logo=github&logoColor=black)](https://github.com/AbuBakkar285/CodeAlpha_Phishing_Awareness_Training)
+
+---
+### 🎓 CampusConnect (Smart University Management Platform)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square) ![Groq](https://img.shields.io/badge/Groq_API-f34f29?style=flat-square&logo=fastapi&logoColor=white)
+- **Problem:** University communication and student management features are fragmented across disparate systems.
+- **Solution:** Built a centralized smart campus platform featuring a Digital Notice Board, Complaint & Issue Management System, Lost & Found portal, and a Hybrid RAG AI Chatbot.
+- **Result:** Deployed a unified full-stack web application engineered for student workflow efficiency and real-time AI assistance.
+
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-00F5D4?style=for-the-badge&logo=vercel&logoColor=black)](https://campus-connect-smart-university-man-chi.vercel.app/)
 
 ---
 
