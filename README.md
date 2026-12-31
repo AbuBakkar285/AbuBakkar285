@@ -73,7 +73,7 @@ AI Automation & n8n Developer, specializing in **Agentic AI systems**, autonomou
 ### 🎓 CampusConnect (Smart University Management Platform)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square) ![Groq](https://img.shields.io/badge/Groq_API-f34f29?style=flat-square&logo=fastapi&logoColor=white)
 - **Problem:** University communication and student management features are fragmented across disparate systems.
-- **Role:** AI / RAG Chatbot Developer (Team Project) — built the Hybrid RAG AI Chatbot module using FastAPI, ChromaDB, Groq API, and a local fallback layer.
+- **Role:** AI / RAG Chatbot Developer (Team Project) built the Hybrid RAG AI Chatbot module using FastAPI, ChromaDB, Groq API, and a local fallback layer.
 - **Solution:** Built a centralized smart campus platform featuring a Digital Notice Board, Complaint & Issue Management System, Lost & Found portal, and a Hybrid RAG AI Chatbot.
 - **Result:** Deployed a unified full-stack web application engineered for student workflow efficiency and real-time AI assistance.
 
